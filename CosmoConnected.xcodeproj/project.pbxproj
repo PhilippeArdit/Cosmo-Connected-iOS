@@ -1,0 +1,464 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05BCD0396C224A59A502C418 /* DeviceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD00F974E214BA5B665970D /* DeviceModels.swift */; };
+		1D4D7A960A144E3D9CE7C82F /* CrashAlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 784D59640DDE4B949B79A6DE /* CrashAlertView.swift */; };
+		4A2EA78E4CD04A04AFC751DF /* DevicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF8C4C124CB4255A5F7A9EB /* DevicesView.swift */; };
+		4B9D9660FDCD4D3A97D0CFBA /* CosmoTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39798034367E4AB6BC9208B8 /* CosmoTheme.swift */; };
+		56DBE9AF71FA422FAF8CF4CD /* CosmoConnectedApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18C4E065185B42788A0C3716 /* CosmoConnectedApp.swift */; };
+		5B2111DBA0A24024A88C5145 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968ED1013D2D47D78C65F204 /* MoreView.swift */; };
+		668DD8899EE940E8B9D1CF25 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82C45CAB4BF4A6D94FD3A57 /* OnboardingView.swift */; };
+		74659E43028949FC86E09AC6 /* AngelsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E04F26918B845FF81F3E006 /* AngelsView.swift */; };
+		7BC6E7914E9C4E25BD499EEB /* BleUUIDs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07A1329EE20D45978C8FA550 /* BleUUIDs.swift */; };
+		80FFD3061DD9454DAEA7B41F /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C1A45013834766AE40BFC4 /* AppModel.swift */; };
+		86DA3194630B47838E3B8C4E /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746594CCF7C347AE8D44E20B /* RootView.swift */; };
+		89E3647245724BA7B90CB374 /* TripTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38706D39745A40D8A0966298 /* TripTracker.swift */; };
+		8CF5273B322C4E799D62F662 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B558BAABFF1D497FB5DE99D1 /* Assets.xcassets */; };
+		97F1B0F3F1C246649B45B39B /* CosmoCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73BC86ADAFDF48F88FBA13A9 /* CosmoCommands.swift */; };
+		A11FAE9636F841EEA9F4D476 /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485C5E1DF2484E40A16D346B /* LocalStore.swift */; };
+		AE3C537250114F23B8F08CC0 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF2355E3FE6D496DA5AD7CF6 /* HomeView.swift */; };
+		B4E297DFC492426DAD923ECB /* GoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C63402C121B437C973E7F26 /* GoView.swift */; };
+		FB662FD3D05145AD9735492D /* CosmoBleManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49BEC71705A147B1BEC1B0FB /* CosmoBleManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07A1329EE20D45978C8FA550 /* BleUUIDs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BleUUIDs.swift; sourceTree = "<group>"; };
+		18C4E065185B42788A0C3716 /* CosmoConnectedApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmoConnectedApp.swift; sourceTree = "<group>"; };
+		38706D39745A40D8A0966298 /* TripTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripTracker.swift; sourceTree = "<group>"; };
+		39798034367E4AB6BC9208B8 /* CosmoTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmoTheme.swift; sourceTree = "<group>"; };
+		3E04F26918B845FF81F3E006 /* AngelsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AngelsView.swift; sourceTree = "<group>"; };
+		485C5E1DF2484E40A16D346B /* LocalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStore.swift; sourceTree = "<group>"; };
+		49BEC71705A147B1BEC1B0FB /* CosmoBleManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmoBleManager.swift; sourceTree = "<group>"; };
+		4C63402C121B437C973E7F26 /* GoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoView.swift; sourceTree = "<group>"; };
+		55B06B900ED442448A60FB7A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		73BC86ADAFDF48F88FBA13A9 /* CosmoCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmoCommands.swift; sourceTree = "<group>"; };
+		746594CCF7C347AE8D44E20B /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		784D59640DDE4B949B79A6DE /* CrashAlertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashAlertView.swift; sourceTree = "<group>"; };
+		968ED1013D2D47D78C65F204 /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+		9D4CC67CA59147B3BF34632A /* CosmoConnected.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CosmoConnected.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B558BAABFF1D497FB5DE99D1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B82C45CAB4BF4A6D94FD3A57 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		BCD00F974E214BA5B665970D /* DeviceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceModels.swift; sourceTree = "<group>"; };
+		C1C1A45013834766AE40BFC4 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		DBF8C4C124CB4255A5F7A9EB /* DevicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesView.swift; sourceTree = "<group>"; };
+		EF2355E3FE6D496DA5AD7CF6 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CCFE3F9CEC1F44C78C31DAD8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F4050E053104D24916446EE /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				EF2355E3FE6D496DA5AD7CF6 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		410C6CB07C074D18A77A19D6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BCD00F974E214BA5B665970D /* DeviceModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		42AD44C2D7F24205A6DC1575 = {
+			isa = PBXGroup;
+			children = (
+				DBCE0D96E9CB40F7B7E0FDF7 /* CosmoConnected */,
+				AD0B7EF1950249EF9027A7A7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		448D9AD522FF4F428ED81EEC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E2314F2880634502B972D723 /* Angels */,
+				94FD288D7087410BA4EC46EE /* Crash */,
+				C2D15DBBEF974E889A492A70 /* Devices */,
+				0F4050E053104D24916446EE /* Home */,
+				9A4EA741BE1344FA97CD1689 /* Onboarding */,
+				4E492F4B980347A081F64F4F /* Settings */,
+				C17864732034416DACCA8A18 /* Trips */,
+				746594CCF7C347AE8D44E20B /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4E492F4B980347A081F64F4F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				968ED1013D2D47D78C65F204 /* MoreView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		7C4879A47A0A4302A4C38A15 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				39798034367E4AB6BC9208B8 /* CosmoTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		7C5F79FA75514061B753B342 /* BLE */ = {
+			isa = PBXGroup;
+			children = (
+				07A1329EE20D45978C8FA550 /* BleUUIDs.swift */,
+				49BEC71705A147B1BEC1B0FB /* CosmoBleManager.swift */,
+				73BC86ADAFDF48F88FBA13A9 /* CosmoCommands.swift */,
+			);
+			path = BLE;
+			sourceTree = "<group>";
+		};
+		94FD288D7087410BA4EC46EE /* Crash */ = {
+			isa = PBXGroup;
+			children = (
+				784D59640DDE4B949B79A6DE /* CrashAlertView.swift */,
+			);
+			path = Crash;
+			sourceTree = "<group>";
+		};
+		970F8F26F89A44959BAD6DDB /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C1C1A45013834766AE40BFC4 /* AppModel.swift */,
+				485C5E1DF2484E40A16D346B /* LocalStore.swift */,
+				38706D39745A40D8A0966298 /* TripTracker.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9A4EA741BE1344FA97CD1689 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				B82C45CAB4BF4A6D94FD3A57 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		AD0B7EF1950249EF9027A7A7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9D4CC67CA59147B3BF34632A /* CosmoConnected.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C17864732034416DACCA8A18 /* Trips */ = {
+			isa = PBXGroup;
+			children = (
+				4C63402C121B437C973E7F26 /* GoView.swift */,
+			);
+			path = Trips;
+			sourceTree = "<group>";
+		};
+		C2D15DBBEF974E889A492A70 /* Devices */ = {
+			isa = PBXGroup;
+			children = (
+				DBF8C4C124CB4255A5F7A9EB /* DevicesView.swift */,
+			);
+			path = Devices;
+			sourceTree = "<group>";
+		};
+		DBCE0D96E9CB40F7B7E0FDF7 /* CosmoConnected */ = {
+			isa = PBXGroup;
+			children = (
+				7C5F79FA75514061B753B342 /* BLE */,
+				410C6CB07C074D18A77A19D6 /* Models */,
+				970F8F26F89A44959BAD6DDB /* Services */,
+				7C4879A47A0A4302A4C38A15 /* Theme */,
+				448D9AD522FF4F428ED81EEC /* Views */,
+				18C4E065185B42788A0C3716 /* CosmoConnectedApp.swift */,
+				B558BAABFF1D497FB5DE99D1 /* Assets.xcassets */,
+				55B06B900ED442448A60FB7A /* Info.plist */,
+			);
+			path = CosmoConnected;
+			sourceTree = "<group>";
+		};
+		E2314F2880634502B972D723 /* Angels */ = {
+			isa = PBXGroup;
+			children = (
+				3E04F26918B845FF81F3E006 /* AngelsView.swift */,
+			);
+			path = Angels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		82986BB8B3284A6B94CD3878 /* CosmoConnected */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE1E9A2928EF4348AA29B5A0 /* Build configuration list for PBXNativeTarget "CosmoConnected" */;
+			buildPhases = (
+				5B6B243CF5434BFE93F3D30B /* Sources */,
+				CCFE3F9CEC1F44C78C31DAD8 /* Frameworks */,
+				F5709DA02A7A4E85B2F419D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CosmoConnected;
+			productName = CosmoConnected;
+			productReference = 9D4CC67CA59147B3BF34632A /* CosmoConnected.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		056CDC318D234058A16BF314 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = 5FD9C54F725D45499D9BB2AE /* Build configuration list for PBXProject "CosmoConnected" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				fr,
+			);
+			mainGroup = 42AD44C2D7F24205A6DC1575;
+			productRefGroup = AD0B7EF1950249EF9027A7A7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				82986BB8B3284A6B94CD3878 /* CosmoConnected */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F5709DA02A7A4E85B2F419D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8CF5273B322C4E799D62F662 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5B6B243CF5434BFE93F3D30B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BC6E7914E9C4E25BD499EEB /* BleUUIDs.swift in Sources */,
+				FB662FD3D05145AD9735492D /* CosmoBleManager.swift in Sources */,
+				97F1B0F3F1C246649B45B39B /* CosmoCommands.swift in Sources */,
+				56DBE9AF71FA422FAF8CF4CD /* CosmoConnectedApp.swift in Sources */,
+				05BCD0396C224A59A502C418 /* DeviceModels.swift in Sources */,
+				80FFD3061DD9454DAEA7B41F /* AppModel.swift in Sources */,
+				A11FAE9636F841EEA9F4D476 /* LocalStore.swift in Sources */,
+				89E3647245724BA7B90CB374 /* TripTracker.swift in Sources */,
+				4B9D9660FDCD4D3A97D0CFBA /* CosmoTheme.swift in Sources */,
+				74659E43028949FC86E09AC6 /* AngelsView.swift in Sources */,
+				1D4D7A960A144E3D9CE7C82F /* CrashAlertView.swift in Sources */,
+				4A2EA78E4CD04A04AFC751DF /* DevicesView.swift in Sources */,
+				AE3C537250114F23B8F08CC0 /* HomeView.swift in Sources */,
+				668DD8899EE940E8B9D1CF25 /* OnboardingView.swift in Sources */,
+				86DA3194630B47838E3B8C4E /* RootView.swift in Sources */,
+				5B2111DBA0A24024A88C5145 /* MoreView.swift in Sources */,
+				B4E297DFC492426DAD923ECB /* GoView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0154E594EE764325B11A67E5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8AE4E302A6234B20933B8219 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B0AAD9C68C6E49CAA38DE2C9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BF57AQ8U7A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CosmoConnected/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cosmo Connected";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cosmo.connected.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E0016E09E3904CB2AEAC6DAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BF57AQ8U7A;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CosmoConnected/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cosmo Connected";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cosmo.connected.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5FD9C54F725D45499D9BB2AE /* Build configuration list for PBXProject "CosmoConnected" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8AE4E302A6234B20933B8219 /* Debug */,
+				0154E594EE764325B11A67E5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EE1E9A2928EF4348AA29B5A0 /* Build configuration list for PBXNativeTarget "CosmoConnected" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0016E09E3904CB2AEAC6DAD /* Debug */,
+				B0AAD9C68C6E49CAA38DE2C9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 056CDC318D234058A16BF314 /* Project object */;
+}

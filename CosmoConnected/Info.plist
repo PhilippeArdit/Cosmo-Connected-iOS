@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Cosmo Connected</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Cosmo Connected utilise le Bluetooth pour détecter et piloter vos feux et télécommandes Cosmo.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Cosmo Connected utilise le Bluetooth pour se connecter à vos appareils Cosmo.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>La localisation sert à enregistrer vos trajets et à partager votre position en cas d’alerte chute.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>La localisation permet de suivre vos trajets pendant que vous roulez.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Les contacts permettent d’ajouter des anges gardiens pour les alertes d’urgence.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Les capteurs de mouvement peuvent aider à détecter une activité vélo.</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>AccentColor</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+	</array>
+</dict>
+</plist>
